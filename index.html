@@ -1,0 +1,1738 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smash Padel Accra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --lime: #c8f135;
+        --lime-dim: #a8cc1f;
+        --ink: #0a0a0a;
+        --ink2: #111111;
+        --ink3: #1a1a1a;
+        --muted: #666;
+        --border: rgba(255, 255, 255, 0.08);
+        --ease: cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: var(--ink);
+        color: #fff;
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+
+      /* NAV */
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 48px;
+        border-bottom: 0.5px solid var(--border);
+        position: sticky;
+        top: 0;
+        background: rgba(10, 10, 10, 0.92);
+        backdrop-filter: blur(12px);
+        z-index: 50;
+      }
+      .nav-logo {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #fff;
+      }
+      .nav-logo span {
+        color: var(--lime);
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+      .nav-links a {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.55);
+        text-decoration: none;
+        transition: color 150ms var(--ease);
+        cursor: pointer;
+      }
+      .nav-links a:hover {
+        color: #fff;
+      }
+      .nav-cta {
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 13px;
+        font-weight: 700;
+        padding: 8px 20px;
+        border-radius: 99px;
+        border: none;
+        cursor: pointer;
+        transition:
+          transform 160ms var(--ease),
+          opacity 140ms;
+        letter-spacing: -0.01em;
+      }
+      .nav-cta:hover {
+        opacity: 0.9;
+      }
+      .nav-cta:active {
+        transform: scale(0.97);
+      }
+
+      /* HERO */
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 440px;
+        gap: 0;
+        min-height: 92vh;
+        padding: 0 48px;
+        align-items: center;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+      .hero-left {
+        padding-right: 56px;
+      }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--lime);
+        margin-bottom: 22px;
+      }
+      .eyebrow-dot {
+        width: 6px;
+        height: 6px;
+        background: var(--lime);
+        border-radius: 50%;
+        animation: pulse 2s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.4;
+          transform: scale(0.7);
+        }
+      }
+      .hero-h1 {
+        font-size: clamp(52px, 5.5vw, 76px);
+        font-weight: 800;
+        line-height: 0.93;
+        letter-spacing: -0.045em;
+        margin-bottom: 26px;
+      }
+      .hero-h1 em {
+        font-style: normal;
+        color: var(--lime);
+      }
+      .hero-sub {
+        font-size: 15px;
+        color: rgba(255, 255, 255, 0.5);
+        line-height: 1.7;
+        max-width: 400px;
+        margin-bottom: 38px;
+      }
+      .hero-actions {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .btn-primary {
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 14px;
+        font-weight: 700;
+        padding: 14px 28px;
+        border-radius: 99px;
+        border: none;
+        cursor: pointer;
+        transition:
+          transform 160ms var(--ease),
+          opacity 140ms;
+        letter-spacing: -0.01em;
+      }
+      .btn-primary:hover {
+        opacity: 0.9;
+      }
+      .btn-primary:active {
+        transform: scale(0.97);
+      }
+      .btn-ghost {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.55);
+        background: none;
+        border: 0.5px solid rgba(255, 255, 255, 0.2);
+        padding: 13px 24px;
+        border-radius: 99px;
+        cursor: pointer;
+        transition:
+          color 150ms,
+          border-color 150ms;
+        font-weight: 500;
+      }
+      .btn-ghost:hover {
+        color: #fff;
+        border-color: rgba(255, 255, 255, 0.45);
+      }
+      .hero-stats {
+        display: flex;
+        gap: 36px;
+        margin-top: 44px;
+        padding-top: 36px;
+        border-top: 0.5px solid var(--border);
+      }
+      .stat-val {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.035em;
+        color: #fff;
+      }
+      .stat-val span {
+        color: var(--lime);
+      }
+      .stat-lab {
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 3px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+
+      /* BOOKING CARD */
+      .booking-card {
+        background: var(--ink3);
+        border: 0.5px solid var(--border);
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .bc-header {
+        padding: 18px 22px 14px;
+        border-bottom: 0.5px solid var(--border);
+      }
+      .bc-title {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 2px;
+        letter-spacing: -0.01em;
+      }
+      .bc-sub {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .bc-tabs {
+        display: flex;
+        gap: 6px;
+        padding: 14px 22px 10px;
+        border-bottom: 0.5px solid var(--border);
+      }
+      .tab {
+        font-size: 12px;
+        font-weight: 600;
+        padding: 5px 14px;
+        border-radius: 99px;
+        cursor: pointer;
+        transition:
+          background 140ms,
+          color 140ms;
+        color: rgba(255, 255, 255, 0.4);
+        border: none;
+        background: none;
+      }
+      .tab.active {
+        background: var(--lime);
+        color: var(--ink);
+      }
+      .cal-wrap {
+        padding: 16px 22px;
+      }
+      .cal-nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 14px;
+      }
+      .cal-month {
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .cal-arr {
+        background: none;
+        border: 0.5px solid var(--border);
+        color: rgba(255, 255, 255, 0.4);
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 14px;
+        transition:
+          color 140ms,
+          border-color 140ms;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .cal-arr:hover {
+        color: #fff;
+        border-color: rgba(255, 255, 255, 0.3);
+      }
+      .cal-grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 3px;
+        text-align: center;
+      }
+      .cal-dow {
+        font-size: 10px;
+        color: var(--muted);
+        padding: 3px 0;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      .cal-day {
+        font-size: 12px;
+        padding: 7px 4px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition:
+          background 130ms,
+          color 130ms;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .cal-day:hover:not(.empty):not(.past) {
+        background: rgba(255, 255, 255, 0.07);
+        color: #fff;
+      }
+      .cal-day.today {
+        color: #fff;
+        font-weight: 700;
+      }
+      .cal-day.selected {
+        background: var(--lime);
+        color: var(--ink);
+        font-weight: 800;
+      }
+      .cal-day.has-slots::after {
+        content: "";
+        display: block;
+        width: 4px;
+        height: 4px;
+        background: var(--lime);
+        border-radius: 50%;
+        margin: 2px auto 0;
+        opacity: 0.6;
+      }
+      .cal-day.selected::after {
+        background: var(--ink);
+      }
+      .cal-day.past {
+        opacity: 0.2;
+        cursor: not-allowed;
+      }
+      .cal-day.empty {
+        cursor: default;
+      }
+      .slots-wrap {
+        padding: 0 22px 14px;
+      }
+      .slots-label {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+      .slots-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 6px;
+      }
+      .slot {
+        font-size: 11px;
+        font-weight: 600;
+        padding: 7px 6px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 0.5px solid var(--border);
+        text-align: center;
+        cursor: pointer;
+        color: rgba(255, 255, 255, 0.6);
+        transition:
+          background 130ms,
+          color 130ms,
+          border-color 130ms;
+      }
+      .slot:hover {
+        background: rgba(255, 255, 255, 0.09);
+        color: #fff;
+      }
+      .slot.sel {
+        background: var(--lime);
+        color: var(--ink);
+        border-color: var(--lime);
+        font-weight: 800;
+      }
+      .slot.full {
+        opacity: 0.3;
+        cursor: not-allowed;
+        text-decoration: line-through;
+      }
+      .duration-row {
+        display: flex;
+        gap: 6px;
+        padding: 10px 22px;
+        border-top: 0.5px solid var(--border);
+      }
+      .dur {
+        font-size: 11px;
+        font-weight: 600;
+        padding: 6px 14px;
+        border-radius: 99px;
+        border: 0.5px solid var(--border);
+        background: none;
+        color: rgba(255, 255, 255, 0.4);
+        cursor: pointer;
+        transition:
+          background 130ms,
+          color 130ms,
+          border-color 130ms;
+      }
+      .dur.sel {
+        background: rgba(200, 241, 53, 0.12);
+        color: var(--lime);
+        border-color: rgba(200, 241, 53, 0.4);
+      }
+      .bc-footer {
+        padding: 14px 22px;
+        border-top: 0.5px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .price-tag {
+        font-size: 14px;
+        font-weight: 800;
+        color: #fff;
+        letter-spacing: -0.02em;
+      }
+      .price-tag small {
+        font-size: 11px;
+        font-weight: 400;
+        color: var(--muted);
+        margin-left: 2px;
+      }
+      .book-btn {
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 700;
+        padding: 10px 22px;
+        border-radius: 99px;
+        border: none;
+        cursor: pointer;
+        transition:
+          transform 160ms var(--ease),
+          opacity 140ms;
+        letter-spacing: -0.01em;
+      }
+      .book-btn:hover {
+        opacity: 0.9;
+      }
+      .book-btn:active {
+        transform: scale(0.97);
+      }
+      .book-btn:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      /* MARQUEE */
+      .marquee-strip {
+        border-top: 0.5px solid var(--border);
+        border-bottom: 0.5px solid var(--border);
+        padding: 13px 0;
+        overflow: hidden;
+        white-space: nowrap;
+      }
+      .marquee-inner {
+        display: inline-flex;
+        animation: marquee 22s linear infinite;
+      }
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      .marquee-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0 30px;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: rgba(255, 255, 255, 0.3);
+      }
+      .marquee-item span {
+        color: var(--lime);
+      }
+
+      /* SECTIONS */
+      .section {
+        padding: 96px 48px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+      .section-eyebrow {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--lime);
+        margin-bottom: 14px;
+      }
+      .section-h2 {
+        font-size: clamp(36px, 4vw, 52px);
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        line-height: 1;
+        margin-bottom: 16px;
+      }
+      .section-sub {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.45);
+        line-height: 1.75;
+        max-width: 480px;
+        margin-bottom: 52px;
+      }
+
+      /* HOW IT WORKS */
+      .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .step-card {
+        background: var(--ink3);
+        border: 0.5px solid var(--border);
+        border-radius: 16px;
+        padding: 26px;
+        position: relative;
+        overflow: hidden;
+      }
+      .step-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: var(--lime);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 400ms var(--ease);
+      }
+      .step-card:hover::before {
+        transform: scaleX(1);
+      }
+      .step-num {
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--lime);
+        letter-spacing: 0.14em;
+        margin-bottom: 18px;
+        text-transform: uppercase;
+      }
+      .step-icon {
+        font-size: 30px;
+        margin-bottom: 14px;
+        color: var(--lime);
+      }
+      .step-title {
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 9px;
+        letter-spacing: -0.02em;
+      }
+      .step-body {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.42);
+        line-height: 1.7;
+      }
+
+      /* COURTS */
+      .courts-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+      .court-card {
+        background: var(--ink3);
+        border: 0.5px solid var(--border);
+        border-radius: 16px;
+        padding: 22px 24px;
+      }
+      .court-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        padding: 4px 11px;
+        border-radius: 99px;
+        margin-bottom: 14px;
+      }
+      .tag-indoor {
+        background: rgba(200, 241, 53, 0.1);
+        color: var(--lime);
+      }
+      .tag-outdoor {
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.45);
+      }
+      .court-name {
+        font-size: 17px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        margin-bottom: 7px;
+      }
+      .court-desc {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.38);
+        line-height: 1.65;
+        margin-bottom: 16px;
+      }
+      .court-features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .feat {
+        font-size: 11px;
+        padding: 4px 11px;
+        border-radius: 99px;
+        background: rgba(255, 255, 255, 0.05);
+        color: rgba(255, 255, 255, 0.4);
+        border: 0.5px solid var(--border);
+      }
+
+      /* PRICING */
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .plan {
+        background: var(--ink3);
+        border: 0.5px solid var(--border);
+        border-radius: 16px;
+        padding: 26px;
+        position: relative;
+      }
+      .plan.featured {
+        border-color: rgba(200, 241, 53, 0.35);
+        background: rgba(200, 241, 53, 0.03);
+      }
+      .plan-badge {
+        position: absolute;
+        top: -12px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 10px;
+        font-weight: 800;
+        padding: 3px 14px;
+        border-radius: 99px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        white-space: nowrap;
+      }
+      .plan-name {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        margin-bottom: 12px;
+      }
+      .plan-price {
+        font-size: 38px;
+        font-weight: 800;
+        letter-spacing: -0.045em;
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .plan-price small {
+        font-size: 14px;
+        font-weight: 400;
+        color: var(--muted);
+      }
+      .plan-unit {
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 22px;
+      }
+      .plan-items {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+        margin-bottom: 26px;
+      }
+      .plan-items li {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.55);
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+      .plan-items li i {
+        color: var(--lime);
+        font-size: 15px;
+        flex-shrink: 0;
+      }
+      .plan-btn {
+        width: 100%;
+        padding: 12px;
+        border-radius: 99px;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+        transition:
+          transform 160ms var(--ease),
+          opacity 140ms,
+          background 140ms;
+        border: none;
+        letter-spacing: -0.01em;
+      }
+      .plan-btn-outline {
+        background: none;
+        border: 0.5px solid rgba(255, 255, 255, 0.18);
+        color: #fff;
+      }
+      .plan-btn-outline:hover {
+        border-color: rgba(255, 255, 255, 0.4);
+      }
+      .plan-btn-fill {
+        background: var(--lime);
+        color: var(--ink);
+      }
+      .plan-btn-fill:hover {
+        opacity: 0.9;
+      }
+      .plan-btn-fill:active {
+        transform: scale(0.97);
+      }
+
+      /* FAQ */
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        max-width: 700px;
+      }
+      .faq-item {
+        border-bottom: 0.5px solid var(--border);
+      }
+      .faq-q {
+        width: 100%;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        text-align: left;
+        padding: 20px 0;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        letter-spacing: -0.01em;
+        gap: 16px;
+        font-family: inherit;
+      }
+      .faq-icon {
+        font-size: 18px;
+        color: var(--muted);
+        transition:
+          transform 280ms var(--ease),
+          color 150ms;
+        flex-shrink: 0;
+      }
+      .faq-item.open .faq-icon {
+        transform: rotate(45deg);
+        color: var(--lime);
+      }
+      .faq-a {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.42);
+        line-height: 1.75;
+        overflow: hidden;
+        max-height: 0;
+        transition:
+          max-height 320ms var(--ease),
+          padding 200ms;
+      }
+      .faq-item.open .faq-a {
+        max-height: 200px;
+        padding-bottom: 18px;
+      }
+
+      /* CONTACT */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 56px;
+        align-items: start;
+      }
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+      }
+      .ci-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        background: rgba(200, 241, 53, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--lime);
+        font-size: 18px;
+        flex-shrink: 0;
+        border: 0.5px solid rgba(200, 241, 53, 0.15);
+      }
+      .ci-label {
+        font-size: 10px;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 3px;
+        font-weight: 600;
+      }
+      .ci-val {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.65);
+        line-height: 1.6;
+      }
+      .map-placeholder {
+        background: var(--ink3);
+        border: 0.5px solid var(--border);
+        border-radius: 14px;
+        height: 200px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 24px;
+        cursor: pointer;
+        transition: border-color 200ms var(--ease);
+      }
+      .map-placeholder:hover {
+        border-color: rgba(200, 241, 53, 0.3);
+      }
+      .map-label {
+        font-size: 12px;
+        color: var(--muted);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+      }
+      .contact-form {
+        background: var(--ink3);
+        border: 0.5px solid var(--border);
+        border-radius: 16px;
+        padding: 26px;
+      }
+      .form-title {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        letter-spacing: -0.01em;
+      }
+      .form-group {
+        margin-bottom: 14px;
+      }
+      .form-label {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        margin-bottom: 6px;
+        display: block;
+      }
+      .form-input {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.04);
+        border: 0.5px solid var(--border);
+        border-radius: 9px;
+        padding: 10px 13px;
+        font-size: 13px;
+        color: #fff;
+        transition: border-color 150ms;
+        font-family: inherit;
+      }
+      .form-input:focus {
+        outline: none;
+        border-color: rgba(200, 241, 53, 0.45);
+      }
+      .form-input::placeholder {
+        color: rgba(255, 255, 255, 0.18);
+      }
+      textarea.form-input {
+        resize: none;
+        height: 84px;
+      }
+      .form-submit {
+        width: 100%;
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 13px;
+        font-weight: 700;
+        padding: 12px;
+        border-radius: 99px;
+        border: none;
+        cursor: pointer;
+        transition:
+          transform 160ms var(--ease),
+          opacity 140ms;
+        margin-top: 6px;
+        letter-spacing: -0.01em;
+        font-family: inherit;
+      }
+      .form-submit:hover {
+        opacity: 0.9;
+      }
+      .form-submit:active {
+        transform: scale(0.97);
+      }
+
+      /* FOOTER */
+      footer {
+        border-top: 0.5px solid var(--border);
+        padding: 26px 48px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .footer-logo {
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      .footer-logo span {
+        color: var(--lime);
+      }
+      .footer-copy {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .divider {
+        height: 0.5px;
+        background: var(--border);
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 48px 24px;
+          min-height: auto;
+          gap: 40px;
+        }
+        .hero-left {
+          padding-right: 0;
+        }
+        .steps-grid,
+        .courts-grid,
+        .pricing-grid {
+          grid-template-columns: 1fr;
+        }
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+        nav {
+          padding: 16px 24px;
+        }
+        .nav-links {
+          display: none;
+        }
+        .section {
+          padding: 64px 24px;
+        }
+        footer {
+          padding: 20px 24px;
+          flex-direction: column;
+          gap: 10px;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="nav-logo">SMASH<span>.</span>PADEL</div>
+      <div class="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#courts">Courts</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button
+        class="nav-cta"
+        onclick="
+          document
+            .getElementById('booking')
+            .scrollIntoView({ behavior: 'smooth' })
+        "
+      >
+        Book a court
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section style="background: var(--ink)">
+      <div class="hero" id="booking">
+        <div class="hero-left">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span> Now open in Accra
+          </div>
+          <h1 class="hero-h1">
+            Play padel.<br /><em>No calls.</em><br />No hassle.
+          </h1>
+          <p class="hero-sub">
+            Accra's premium padel experience. Pick your court, choose your time,
+            and show up ready to play — all in under 60 seconds.
+          </p>
+          <div class="hero-actions">
+            <button
+              class="btn-primary"
+              onclick="
+                document
+                  .getElementById('booking')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Book now
+            </button>
+            <button
+              class="btn-ghost"
+              onclick="
+                document
+                  .getElementById('courts')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              See our courts
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-val">4<span>+</span></div>
+              <div class="stat-lab">Padel courts</div>
+            </div>
+            <div>
+              <div class="stat-val">6am<span>–</span>10pm</div>
+              <div class="stat-lab">Daily hours</div>
+            </div>
+            <div>
+              <div class="stat-val">GHS<span> 180</span></div>
+              <div class="stat-lab">From / hour</div>
+            </div>
+          </div>
+        </div>
+        <div class="booking-card">
+          <div class="bc-header">
+            <div class="bc-title">Book a session</div>
+            <div class="bc-sub">Select a date, time and duration</div>
+          </div>
+          <div class="bc-tabs">
+            <button class="tab active" onclick="setCourt(this, 'Court 1')">
+              Court 1
+            </button>
+            <button class="tab" onclick="setCourt(this, 'Court 2')">
+              Court 2
+            </button>
+            <button class="tab" onclick="setCourt(this, 'Court 3')">
+              Court 3
+            </button>
+            <button class="tab" onclick="setCourt(this, 'Court 4')">
+              Court 4
+            </button>
+          </div>
+          <div class="cal-wrap">
+            <div class="cal-nav">
+              <button class="cal-arr" onclick="prevMonth()">
+                <i class="ti ti-chevron-left"></i>
+              </button>
+              <span class="cal-month" id="cal-month-label"></span>
+              <button class="cal-arr" onclick="nextMonth()">
+                <i class="ti ti-chevron-right"></i>
+              </button>
+            </div>
+            <div class="cal-grid" id="cal-grid"></div>
+          </div>
+          <div class="slots-wrap">
+            <div class="slots-label" id="slots-label">Available times</div>
+            <div class="slots-grid" id="slots-grid"></div>
+          </div>
+          <div class="duration-row">
+            <button class="dur sel" onclick="setDur(this, 60, 'GHS 180')">
+              1 hr
+            </button>
+            <button class="dur" onclick="setDur(this, 90, 'GHS 260')">
+              1.5 hrs
+            </button>
+            <button class="dur" onclick="setDur(this, 120, 'GHS 340')">
+              2 hrs
+            </button>
+          </div>
+          <div class="bc-footer">
+            <div class="price-tag" id="price-tag">
+              GHS 180 <small>/ session</small>
+            </div>
+            <button
+              class="book-btn"
+              id="book-btn"
+              onclick="confirmBook()"
+              disabled
+            >
+              Confirm booking
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-strip">
+      <div class="marquee-inner" id="marquee-inner"></div>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" style="background: var(--ink)">
+      <div class="section">
+        <div class="section-eyebrow">How it works</div>
+        <h2 class="section-h2">Three steps.<br />You're on court.</h2>
+        <p class="section-sub">
+          No phone calls. No waiting. Book in under a minute and get back to
+          what matters — playing.
+        </p>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">Step 01</div>
+            <div class="step-icon"><i class="ti ti-calendar-check"></i></div>
+            <div class="step-title">Pick your slot</div>
+            <div class="step-body">
+              Choose from available courts, pick a date and time that suits you,
+              and select how long you want to play.
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">Step 02</div>
+            <div class="step-icon"><i class="ti ti-credit-card"></i></div>
+            <div class="step-title">Confirm & pay</div>
+            <div class="step-body">
+              Secure your booking instantly with Mobile Money or card. Your spot
+              is locked in the moment you confirm.
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">Step 03</div>
+            <div class="step-icon"><i class="ti ti-run"></i></div>
+            <div class="step-title">Show up & play</div>
+            <div class="step-body">
+              Arrive at your court. Show your booking confirmation at reception
+              and step straight onto the court — rackets ready.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- COURTS -->
+    <section id="courts" style="background: var(--ink)">
+      <div class="section">
+        <div class="section-eyebrow">Our courts</div>
+        <h2 class="section-h2">Four courts.<br />World-class surfaces.</h2>
+        <p class="section-sub">
+          Every court is built to international padel federation standards with
+          panoramic glass walls and pro-grade artificial turf.
+        </p>
+        <div class="courts-grid">
+          <div class="court-card">
+            <div class="court-tag tag-indoor">
+              <i class="ti ti-home"></i> Indoor
+            </div>
+            <div class="court-name">Court 1 — The Arena</div>
+            <div class="court-desc">
+              Our flagship fully enclosed court with climate control,
+              broadcast-grade LED lighting, and tiered spectator seating for up
+              to 30 guests.
+            </div>
+            <div class="court-features">
+              <span class="feat">Climate controlled</span
+              ><span class="feat">LED lighting</span
+              ><span class="feat">Spectator seating</span
+              ><span class="feat">4-wall glass</span>
+            </div>
+          </div>
+          <div class="court-card">
+            <div class="court-tag tag-indoor">
+              <i class="ti ti-home"></i> Indoor
+            </div>
+            <div class="court-name">Court 2 — The Club</div>
+            <div class="court-desc">
+              A versatile indoor court perfect for casual play and training
+              sessions. Full glass walls with excellent natural light during the
+              day.
+            </div>
+            <div class="court-features">
+              <span class="feat">Full glass walls</span
+              ><span class="feat">Training wall</span
+              ><span class="feat">Pro turf</span>
+            </div>
+          </div>
+          <div class="court-card">
+            <div class="court-tag tag-outdoor">
+              <i class="ti ti-sun"></i> Outdoor
+            </div>
+            <div class="court-name">Court 3 — The Open</div>
+            <div class="court-desc">
+              Open-air padel under the Accra sky. Shaded surround with evening
+              floodlights for sessions after dark. Best when the breeze is
+              blowing.
+            </div>
+            <div class="court-features">
+              <span class="feat">Floodlit</span
+              ><span class="feat">Shaded walkway</span
+              ><span class="feat">Open air</span>
+            </div>
+          </div>
+          <div class="court-card">
+            <div class="court-tag tag-outdoor">
+              <i class="ti ti-sun"></i> Outdoor
+            </div>
+            <div class="court-name">Court 4 — The View</div>
+            <div class="court-desc">
+              Elevated outdoor court with a panoramic view of the Accra skyline.
+              The most photographed spot on site. Book early — it fills fast.
+            </div>
+            <div class="court-features">
+              <span class="feat">Panoramic view</span
+              ><span class="feat">Floodlit</span
+              ><span class="feat">Premium turf</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- PRICING -->
+    <section id="pricing" style="background: var(--ink)">
+      <div class="section">
+        <div class="section-eyebrow">Pricing</div>
+        <h2 class="section-h2">Simple, honest pricing.</h2>
+        <p class="section-sub">
+          Pay per session or save more with a membership. No hidden fees, no
+          surprises.
+        </p>
+        <div class="pricing-grid">
+          <div class="plan">
+            <div class="plan-name">Drop-in</div>
+            <div class="plan-price">GHS 180 <small>– 340</small></div>
+            <div class="plan-unit">per session (1–2 hrs)</div>
+            <ul class="plan-items">
+              <li><i class="ti ti-check"></i>Any available court</li>
+              <li><i class="ti ti-check"></i>Online booking</li>
+              <li><i class="ti ti-check"></i>Racket hire available</li>
+              <li><i class="ti ti-check"></i>MoMo & card accepted</li>
+            </ul>
+            <button
+              class="plan-btn plan-btn-outline"
+              onclick="
+                document
+                  .getElementById('booking')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Book a session
+            </button>
+          </div>
+          <div class="plan featured">
+            <div class="plan-badge">Most popular</div>
+            <div class="plan-name">Monthly pass</div>
+            <div class="plan-price">GHS 950</div>
+            <div class="plan-unit">per month · up to 8 sessions</div>
+            <ul class="plan-items">
+              <li><i class="ti ti-check"></i>Priority court access</li>
+              <li><i class="ti ti-check"></i>8 sessions / month</li>
+              <li><i class="ti ti-check"></i>Free racket hire</li>
+              <li><i class="ti ti-check"></i>Guest passes (2/mo)</li>
+              <li><i class="ti ti-check"></i>Locker storage</li>
+            </ul>
+            <button
+              class="plan-btn plan-btn-fill"
+              onclick="
+                document
+                  .getElementById('contact')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Get started
+            </button>
+          </div>
+          <div class="plan">
+            <div class="plan-name">Corporate</div>
+            <div class="plan-price">Custom</div>
+            <div class="plan-unit">for teams & events</div>
+            <ul class="plan-items">
+              <li><i class="ti ti-check"></i>Exclusive court blocks</li>
+              <li><i class="ti ti-check"></i>Tournament hosting</li>
+              <li><i class="ti ti-check"></i>Coaching sessions</li>
+              <li><i class="ti ti-check"></i>Catering options</li>
+            </ul>
+            <button
+              class="plan-btn plan-btn-outline"
+              onclick="
+                document
+                  .getElementById('contact')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Talk to us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- FAQ -->
+    <section id="faq" style="background: var(--ink)">
+      <div class="section">
+        <div class="section-eyebrow">FAQ</div>
+        <h2 class="section-h2">Questions answered.</h2>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- CONTACT -->
+    <section id="contact" style="background: var(--ink)">
+      <div class="section">
+        <div class="section-eyebrow">Find us</div>
+        <h2 class="section-h2">Come play.</h2>
+        <div class="contact-grid">
+          <div>
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="ci-icon"><i class="ti ti-map-pin"></i></div>
+                <div>
+                  <div class="ci-label">Location</div>
+                  <div class="ci-val">
+                    Cantonments Sports Complex,<br />Accra, Greater Accra
+                  </div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon"><i class="ti ti-clock"></i></div>
+                <div>
+                  <div class="ci-label">Opening hours</div>
+                  <div class="ci-val">
+                    Monday – Friday: 6am – 10pm<br />Weekends: 7am – 10pm
+                  </div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon"><i class="ti ti-phone"></i></div>
+                <div>
+                  <div class="ci-label">Phone / WhatsApp</div>
+                  <div class="ci-val">+233 55 123 4567</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon"><i class="ti ti-mail"></i></div>
+                <div>
+                  <div class="ci-label">Email</div>
+                  <div class="ci-val">hello@smashpadel.com.gh</div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="map-placeholder"
+              onclick="
+                window.open(
+                  'https://maps.google.com/?q=Cantonments+Accra',
+                  '_blank',
+                )
+              "
+            >
+              <div class="map-label">
+                <i
+                  class="ti ti-map"
+                  style="font-size: 30px; color: var(--muted)"
+                ></i
+                >Cantonments, Accra<br /><span
+                  style="font-size: 11px; color: var(--muted)"
+                  >Click to open in Google Maps</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <div class="form-title">Send us a message</div>
+            <div class="form-group">
+              <label class="form-label">Name</label>
+              <input
+                class="form-input"
+                type="text"
+                placeholder="Your full name"
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone / Email</label>
+              <input
+                class="form-input"
+                type="text"
+                placeholder="+233 or email address"
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea
+                class="form-input"
+                placeholder="Ask about memberships, events, coaching..."
+              ></textarea>
+            </div>
+            <button class="form-submit">Send message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-logo">SMASH<span>.</span>PADEL</div>
+      <div class="footer-copy">
+        © 2026 Smash Padel Accra. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      const months = [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+      ];
+      const dows = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
+      const slotsData = {
+        "Court 1": [
+          "06:00",
+          "07:30",
+          "09:00",
+          "10:30",
+          "14:00",
+          "15:30",
+          "17:00",
+          "18:30",
+          "20:00",
+        ],
+        "Court 2": [
+          "07:00",
+          "08:30",
+          "11:00",
+          "13:00",
+          "16:00",
+          "17:30",
+          "19:00",
+        ],
+        "Court 3": [
+          "06:30",
+          "08:00",
+          "10:00",
+          "12:30",
+          "16:30",
+          "18:00",
+          "19:30",
+          "21:00",
+        ],
+        "Court 4": [
+          "07:30",
+          "09:30",
+          "11:30",
+          "14:30",
+          "17:00",
+          "18:30",
+          "20:30",
+        ],
+      };
+      const fullSlots = {
+        "Court 1": ["07:30", "15:30"],
+        "Court 2": ["08:30", "13:00"],
+        "Court 3": ["08:00", "18:00"],
+        "Court 4": ["09:30", "17:00"],
+      };
+      const today = new Date();
+      let curYear = today.getFullYear(),
+        curMonth = today.getMonth(),
+        selDay = null,
+        selCourt = "Court 1",
+        selSlot = null,
+        selDur = 60;
+
+      function renderCal() {
+        document.getElementById("cal-month-label").textContent =
+          `${months[curMonth]} ${curYear}`;
+        const grid = document.getElementById("cal-grid");
+        grid.innerHTML = dows
+          .map((d) => `<div class="cal-dow">${d}</div>`)
+          .join("");
+        const first = new Date(curYear, curMonth, 1).getDay();
+        const days = new Date(curYear, curMonth + 1, 0).getDate();
+        const slotsWithDots = [
+          3, 5, 7, 9, 12, 14, 16, 17, 19, 21, 22, 24, 26, 28,
+        ];
+        for (let i = 0; i < first; i++)
+          grid.innerHTML += `<div class="cal-day empty"></div>`;
+        for (let d = 1; d <= days; d++) {
+          const date = new Date(curYear, curMonth, d);
+          const isPast =
+            date <
+            new Date(today.getFullYear(), today.getMonth(), today.getDate());
+          const isToday = date.toDateString() === today.toDateString();
+          const isSel = selDay === d && curMonth === today.getMonth();
+          const hasDots = slotsWithDots.includes(d) && !isPast;
+          let cls = "cal-day";
+          if (isPast) cls += " past";
+          if (isToday) cls += " today";
+          if (isSel) cls += " selected";
+          if (hasDots && !isSel) cls += " has-slots";
+          grid.innerHTML += `<div class="${cls}" onclick="selectDay(${d})">${d}</div>`;
+        }
+      }
+
+      function selectDay(d) {
+        const date = new Date(curYear, curMonth, d);
+        if (
+          date <
+          new Date(today.getFullYear(), today.getMonth(), today.getDate())
+        )
+          return;
+        selDay = d;
+        selSlot = null;
+        renderCal();
+        renderSlots();
+        updateBookBtn();
+      }
+
+      function prevMonth() {
+        if (curMonth === 0) {
+          curMonth = 11;
+          curYear--;
+        } else curMonth--;
+        selDay = null;
+        renderCal();
+        renderSlots();
+      }
+      function nextMonth() {
+        if (curMonth === 11) {
+          curMonth = 0;
+          curYear++;
+        } else curMonth++;
+        selDay = null;
+        renderCal();
+        renderSlots();
+      }
+
+      function setCourt(el, court) {
+        document
+          .querySelectorAll(".tab")
+          .forEach((t) => t.classList.remove("active"));
+        el.classList.add("active");
+        selCourt = court;
+        selSlot = null;
+        renderSlots();
+        updateBookBtn();
+      }
+
+      function renderSlots() {
+        const grid = document.getElementById("slots-grid");
+        const label = document.getElementById("slots-label");
+        if (!selDay) {
+          grid.innerHTML = `<div style="grid-column:1/-1;font-size:12px;color:var(--muted);padding:8px 0">Select a date first</div>`;
+          return;
+        }
+        label.textContent = `Available — ${months[curMonth]} ${selDay}`;
+        const slots = slotsData[selCourt] || [];
+        const full = fullSlots[selCourt] || [];
+        grid.innerHTML = slots
+          .map((s) => {
+            const isFull = full.includes(s);
+            const isSel = selSlot === s;
+            return `<div class="slot${isFull ? " full" : ""}${isSel ? " sel" : ""}" onclick="${isFull ? "" : "selectSlot(this,'" + s + "')"}">${s}${isFull ? " Full" : ""}</div>`;
+          })
+          .join("");
+      }
+
+      function selectSlot(el, slot) {
+        document
+          .querySelectorAll(".slot")
+          .forEach((s) => s.classList.remove("sel"));
+        el.classList.add("sel");
+        selSlot = slot;
+        updateBookBtn();
+      }
+
+      function setDur(el, mins, price) {
+        document
+          .querySelectorAll(".dur")
+          .forEach((d) => d.classList.remove("sel"));
+        el.classList.add("sel");
+        selDur = mins;
+        document.getElementById("price-tag").innerHTML =
+          `${price} <small>/ session</small>`;
+      }
+
+      function updateBookBtn() {
+        document.getElementById("book-btn").disabled = !(selDay && selSlot);
+      }
+
+      function confirmBook() {
+        if (!selDay || !selSlot) return;
+        const btn = document.getElementById("book-btn");
+        btn.textContent = "Booking...";
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.textContent = "Booked!";
+          btn.style.background = "#fff";
+          btn.style.color = "var(--ink)";
+          setTimeout(() => {
+            btn.textContent = "Confirm booking";
+            btn.style.background = "";
+            btn.style.color = "";
+            selSlot = null;
+            renderSlots();
+            updateBookBtn();
+          }, 3000);
+        }, 900);
+      }
+
+      // Marquee
+      const items = [
+        "Premium padel courts",
+        "Book in 60 seconds",
+        "4 courts available",
+        "Cantonments, Accra",
+        "Open 6am – 10pm",
+        "MoMo accepted",
+        "Pro-grade turf",
+        "Glass panoramic walls",
+      ];
+      const mi = document.getElementById("marquee-inner");
+      [...items, ...items].forEach((t) => {
+        const d = document.createElement("div");
+        d.className = "marquee-item";
+        d.innerHTML = `${t} <span>&#10022;</span>`;
+        mi.appendChild(d);
+      });
+
+      // FAQ
+      const faqs = [
+        {
+          q: "Do I need to bring my own racket?",
+          a: "Rackets are available to hire at the reception for GHS 20/session. We recommend booking ahead to guarantee availability on busy days.",
+        },
+        {
+          q: "Can I cancel or reschedule my booking?",
+          a: "Yes — cancellations made more than 24 hours before the session receive a full refund. Reschedules can be made up to 6 hours before your slot at no charge.",
+        },
+        {
+          q: "How many players can play on one court?",
+          a: "Padel is played 2v2, so each court booking is for 4 players. If you need fewer spots, drop-in partner matching is available on request.",
+        },
+        {
+          q: "Is coaching available?",
+          a: "Yes. We have certified coaches available for private and group lessons. Contact us to schedule or add coaching to your booking.",
+        },
+        {
+          q: "What payment methods do you accept?",
+          a: "We accept MTN MoMo, Vodafone Cash, AirtelTigo Money, Visa/Mastercard, and cash at reception.",
+        },
+      ];
+      const fl = document.getElementById("faq-list");
+      faqs.forEach((f) => {
+        const item = document.createElement("div");
+        item.className = "faq-item";
+        item.innerHTML = `<button class="faq-q" onclick="toggleFaq(this)">${f.q}<i class="ti ti-plus faq-icon"></i></button><div class="faq-a">${f.a}</div>`;
+        fl.appendChild(item);
+      });
+
+      function toggleFaq(btn) {
+        const item = btn.closest(".faq-item");
+        const isOpen = item.classList.contains("open");
+        document
+          .querySelectorAll(".faq-item")
+          .forEach((i) => i.classList.remove("open"));
+        if (!isOpen) item.classList.add("open");
+      }
+
+      renderCal();
+      renderSlots();
+    </script>
+  </body>
+</html>
