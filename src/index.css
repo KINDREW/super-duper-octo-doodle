@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: #0A0A0A; color: #fff; }
+  ::selection { background: #C8F135; color: #0A0A0A; }
+}
+
+@layer utilities {
+  .border-ink { border-color: rgba(255,255,255,0.08); }
+  .text-muted { color: #666; }
+}
